@@ -1,0 +1,6 @@
+bin/
+obj/
+data/
+wwwroot/
+*.user
+run/
